@@ -1,0 +1,7575 @@
+{
+  "format": "CrosshairVibeLibrary",
+  "version": 1,
+  "crosshairs": [
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Classic_4x4",
+      "grid": 4,
+      "cells": [
+        {
+          "x": 1,
+          "y": 0,
+          "color": "#ffffff"
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "color": "#ffffff"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "color": "#ffffff"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "color": "#ffffff"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Compact_Dot_4x4",
+      "grid": 4,
+      "cells": [
+        {
+          "x": 1,
+          "y": 1,
+          "color": "#00ff66"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "color": "#00ff66"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "color": "#00ff66"
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "color": "#00ff66"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Open_Cross_4x4",
+      "grid": 4,
+      "cells": [
+        {
+          "x": 1,
+          "y": 0,
+          "color": "#ffffff"
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "color": "#ffffff"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "color": "#ffffff"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "color": "#ffffff"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Long_Cross_4x4",
+      "grid": 4,
+      "cells": [
+        {
+          "x": 1,
+          "y": 0,
+          "color": "#ffffff"
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "color": "#ffffff"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "color": "#ffffff"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "color": "#ffffff"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Tactical_4x4",
+      "grid": 4,
+      "cells": [
+        {
+          "x": 1,
+          "y": 0,
+          "color": "#00ff66"
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "color": "#00ff66"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "color": "#00ff66"
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "color": "#00ff66"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "color": "#00ff66"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "color": "#00ff66"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "color": "#00ff66"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "color": "#00ff66"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Dot_And_Cross_4x4",
+      "grid": 4,
+      "cells": [
+        {
+          "x": 1,
+          "y": 0,
+          "color": "#00ff66"
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "color": "#00ff66"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "color": "#00ff66"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "color": "#00ff66"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "color": "#00ff66"
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "color": "#00ff66"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "color": "#00ff66"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "color": "#00ff66"
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "color": "#00ff66"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "color": "#00ff66"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "color": "#00ff66"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "color": "#00ff66"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Four_Arms_4x4",
+      "grid": 4,
+      "cells": [
+        {
+          "x": 1,
+          "y": 0,
+          "color": "#ffffff"
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "color": "#ffffff"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "color": "#ffffff"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "color": "#ffffff"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Ring_4x4",
+      "grid": 4,
+      "cells": [
+        {
+          "x": 1,
+          "y": 0,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "color": "#00d8ff"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Square_4x4",
+      "grid": 4,
+      "cells": [
+        {
+          "x": 0,
+          "y": 0,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 3,
+          "y": 0,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 0,
+          "y": 3,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 3,
+          "y": 3,
+          "color": "#ffcc00"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Classic_8x8",
+      "grid": 8,
+      "cells": [
+        {
+          "x": 3,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 2,
+          "color": "#ffffff"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 5,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 6,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 1,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 2,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 5,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 6,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 5,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 5,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 6,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 6,
+          "color": "#ffffff"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Compact_Dot_8x8",
+      "grid": 8,
+      "cells": [
+        {
+          "x": 3,
+          "y": 3,
+          "color": "#00ff66"
+        },
+        {
+          "x": 4,
+          "y": 3,
+          "color": "#00ff66"
+        },
+        {
+          "x": 3,
+          "y": 4,
+          "color": "#00ff66"
+        },
+        {
+          "x": 4,
+          "y": 4,
+          "color": "#00ff66"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Open_Cross_8x8",
+      "grid": 8,
+      "cells": [
+        {
+          "x": 3,
+          "y": 0,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 0,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 0,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 6,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 0,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 1,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 6,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 6,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 6,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 7,
+          "color": "#ffffff"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Long_Cross_8x8",
+      "grid": 8,
+      "cells": [
+        {
+          "x": 3,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 2,
+          "color": "#ffffff"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 5,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 6,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 1,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 2,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 5,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 6,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 5,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 5,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 6,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 6,
+          "color": "#ffffff"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Tactical_8x8",
+      "grid": 8,
+      "cells": [
+        {
+          "x": 3,
+          "y": 1,
+          "color": "#00ff66"
+        },
+        {
+          "x": 4,
+          "y": 1,
+          "color": "#00ff66"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "color": "#00ff66"
+        },
+        {
+          "x": 4,
+          "y": 2,
+          "color": "#00ff66"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "color": "#00ff66"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "color": "#00ff66"
+        },
+        {
+          "x": 3,
+          "y": 3,
+          "color": "#00ff66"
+        },
+        {
+          "x": 4,
+          "y": 3,
+          "color": "#00ff66"
+        },
+        {
+          "x": 5,
+          "y": 3,
+          "color": "#00ff66"
+        },
+        {
+          "x": 6,
+          "y": 3,
+          "color": "#00ff66"
+        },
+        {
+          "x": 1,
+          "y": 4,
+          "color": "#00ff66"
+        },
+        {
+          "x": 2,
+          "y": 4,
+          "color": "#00ff66"
+        },
+        {
+          "x": 3,
+          "y": 4,
+          "color": "#00ff66"
+        },
+        {
+          "x": 4,
+          "y": 4,
+          "color": "#00ff66"
+        },
+        {
+          "x": 5,
+          "y": 4,
+          "color": "#00ff66"
+        },
+        {
+          "x": 6,
+          "y": 4,
+          "color": "#00ff66"
+        },
+        {
+          "x": 3,
+          "y": 5,
+          "color": "#00ff66"
+        },
+        {
+          "x": 4,
+          "y": 5,
+          "color": "#00ff66"
+        },
+        {
+          "x": 3,
+          "y": 6,
+          "color": "#00ff66"
+        },
+        {
+          "x": 4,
+          "y": 6,
+          "color": "#00ff66"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Dot_And_Cross_8x8",
+      "grid": 8,
+      "cells": [
+        {
+          "x": 3,
+          "y": 1,
+          "color": "#00ff66"
+        },
+        {
+          "x": 4,
+          "y": 1,
+          "color": "#00ff66"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "color": "#00ff66"
+        },
+        {
+          "x": 4,
+          "y": 2,
+          "color": "#00ff66"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "color": "#00ff66"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "color": "#00ff66"
+        },
+        {
+          "x": 3,
+          "y": 3,
+          "color": "#00ff66"
+        },
+        {
+          "x": 4,
+          "y": 3,
+          "color": "#00ff66"
+        },
+        {
+          "x": 5,
+          "y": 3,
+          "color": "#00ff66"
+        },
+        {
+          "x": 6,
+          "y": 3,
+          "color": "#00ff66"
+        },
+        {
+          "x": 1,
+          "y": 4,
+          "color": "#00ff66"
+        },
+        {
+          "x": 2,
+          "y": 4,
+          "color": "#00ff66"
+        },
+        {
+          "x": 3,
+          "y": 4,
+          "color": "#00ff66"
+        },
+        {
+          "x": 4,
+          "y": 4,
+          "color": "#00ff66"
+        },
+        {
+          "x": 5,
+          "y": 4,
+          "color": "#00ff66"
+        },
+        {
+          "x": 6,
+          "y": 4,
+          "color": "#00ff66"
+        },
+        {
+          "x": 3,
+          "y": 5,
+          "color": "#00ff66"
+        },
+        {
+          "x": 4,
+          "y": 5,
+          "color": "#00ff66"
+        },
+        {
+          "x": 3,
+          "y": 6,
+          "color": "#00ff66"
+        },
+        {
+          "x": 4,
+          "y": 6,
+          "color": "#00ff66"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Four_Arms_8x8",
+      "grid": 8,
+      "cells": [
+        {
+          "x": 3,
+          "y": 0,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 0,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 2,
+          "color": "#ffffff"
+        },
+        {
+          "x": 0,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 5,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 6,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 0,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 1,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 2,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 5,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 6,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 5,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 5,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 6,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 6,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 7,
+          "color": "#ffffff"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Ring_8x8",
+      "grid": 8,
+      "cells": [
+        {
+          "x": 2,
+          "y": 2,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 4,
+          "y": 2,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 5,
+          "y": 2,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 5,
+          "y": 3,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 2,
+          "y": 4,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 5,
+          "y": 4,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 2,
+          "y": 5,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 3,
+          "y": 5,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 4,
+          "y": 5,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 5,
+          "y": 5,
+          "color": "#00d8ff"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Square_8x8",
+      "grid": 8,
+      "cells": [
+        {
+          "x": 2,
+          "y": 2,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 4,
+          "y": 2,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 5,
+          "y": 2,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 5,
+          "y": 3,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 2,
+          "y": 4,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 5,
+          "y": 4,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 2,
+          "y": 5,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 3,
+          "y": 5,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 4,
+          "y": 5,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 5,
+          "y": 5,
+          "color": "#ffcc00"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Classic_16x16",
+      "grid": 16,
+      "cells": [
+        {
+          "x": 7,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 2,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 2,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 5,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 5,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 6,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 6,
+          "color": "#ffffff"
+        },
+        {
+          "x": 1,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 2,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 5,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 9,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 10,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 11,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 12,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 13,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 14,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 1,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 2,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 5,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 6,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 9,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 10,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 11,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 12,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 13,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 14,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 9,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 9,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 10,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 10,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 11,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 11,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 12,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 12,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 13,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 13,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 14,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 14,
+          "color": "#ffffff"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Compact_Dot_16x16",
+      "grid": 16,
+      "cells": [
+        {
+          "x": 7,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 7,
+          "y": 8,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 8,
+          "color": "#00ff66"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Open_Cross_16x16",
+      "grid": 16,
+      "cells": [
+        {
+          "x": 7,
+          "y": 0,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 0,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 2,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 2,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 5,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 5,
+          "color": "#ffffff"
+        },
+        {
+          "x": 0,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 1,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 2,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 5,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 10,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 11,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 12,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 13,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 14,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 0,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 1,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 2,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 5,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 10,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 11,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 12,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 13,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 14,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 10,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 10,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 11,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 11,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 12,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 12,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 13,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 13,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 14,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 14,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 15,
+          "color": "#ffffff"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Long_Cross_16x16",
+      "grid": 16,
+      "cells": [
+        {
+          "x": 7,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 2,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 2,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 5,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 5,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 6,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 6,
+          "color": "#ffffff"
+        },
+        {
+          "x": 1,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 2,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 5,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 9,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 10,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 11,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 12,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 13,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 14,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 1,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 2,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 5,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 6,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 9,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 10,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 11,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 12,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 13,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 14,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 9,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 9,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 10,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 10,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 11,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 11,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 12,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 12,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 13,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 13,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 14,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 14,
+          "color": "#ffffff"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Tactical_16x16",
+      "grid": 16,
+      "cells": [
+        {
+          "x": 7,
+          "y": 1,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 1,
+          "color": "#00ff66"
+        },
+        {
+          "x": 7,
+          "y": 2,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 2,
+          "color": "#00ff66"
+        },
+        {
+          "x": 7,
+          "y": 3,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 3,
+          "color": "#00ff66"
+        },
+        {
+          "x": 7,
+          "y": 4,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 4,
+          "color": "#00ff66"
+        },
+        {
+          "x": 7,
+          "y": 5,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 5,
+          "color": "#00ff66"
+        },
+        {
+          "x": 1,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 2,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 3,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 4,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 5,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 7,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 10,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 11,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 12,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 13,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 14,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 1,
+          "y": 8,
+          "color": "#00ff66"
+        },
+        {
+          "x": 2,
+          "y": 8,
+          "color": "#00ff66"
+        },
+        {
+          "x": 3,
+          "y": 8,
+          "color": "#00ff66"
+        },
+        {
+          "x": 4,
+          "y": 8,
+          "color": "#00ff66"
+        },
+        {
+          "x": 5,
+          "y": 8,
+          "color": "#00ff66"
+        },
+        {
+          "x": 7,
+          "y": 8,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 8,
+          "color": "#00ff66"
+        },
+        {
+          "x": 10,
+          "y": 8,
+          "color": "#00ff66"
+        },
+        {
+          "x": 11,
+          "y": 8,
+          "color": "#00ff66"
+        },
+        {
+          "x": 12,
+          "y": 8,
+          "color": "#00ff66"
+        },
+        {
+          "x": 13,
+          "y": 8,
+          "color": "#00ff66"
+        },
+        {
+          "x": 14,
+          "y": 8,
+          "color": "#00ff66"
+        },
+        {
+          "x": 7,
+          "y": 10,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 10,
+          "color": "#00ff66"
+        },
+        {
+          "x": 7,
+          "y": 11,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 11,
+          "color": "#00ff66"
+        },
+        {
+          "x": 7,
+          "y": 12,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 12,
+          "color": "#00ff66"
+        },
+        {
+          "x": 7,
+          "y": 13,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 13,
+          "color": "#00ff66"
+        },
+        {
+          "x": 7,
+          "y": 14,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 14,
+          "color": "#00ff66"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Dot_And_Cross_16x16",
+      "grid": 16,
+      "cells": [
+        {
+          "x": 7,
+          "y": 1,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 1,
+          "color": "#00ff66"
+        },
+        {
+          "x": 7,
+          "y": 2,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 2,
+          "color": "#00ff66"
+        },
+        {
+          "x": 7,
+          "y": 3,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 3,
+          "color": "#00ff66"
+        },
+        {
+          "x": 7,
+          "y": 4,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 4,
+          "color": "#00ff66"
+        },
+        {
+          "x": 7,
+          "y": 5,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 5,
+          "color": "#00ff66"
+        },
+        {
+          "x": 7,
+          "y": 6,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 6,
+          "color": "#00ff66"
+        },
+        {
+          "x": 1,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 2,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 3,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 4,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 5,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 7,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 9,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 10,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 11,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 12,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 13,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 14,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 1,
+          "y": 8,
+          "color": "#00ff66"
+        },
+        {
+          "x": 2,
+          "y": 8,
+          "color": "#00ff66"
+        },
+        {
+          "x": 3,
+          "y": 8,
+          "color": "#00ff66"
+        },
+        {
+          "x": 4,
+          "y": 8,
+          "color": "#00ff66"
+        },
+        {
+          "x": 5,
+          "y": 8,
+          "color": "#00ff66"
+        },
+        {
+          "x": 6,
+          "y": 8,
+          "color": "#00ff66"
+        },
+        {
+          "x": 7,
+          "y": 8,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 8,
+          "color": "#00ff66"
+        },
+        {
+          "x": 9,
+          "y": 8,
+          "color": "#00ff66"
+        },
+        {
+          "x": 10,
+          "y": 8,
+          "color": "#00ff66"
+        },
+        {
+          "x": 11,
+          "y": 8,
+          "color": "#00ff66"
+        },
+        {
+          "x": 12,
+          "y": 8,
+          "color": "#00ff66"
+        },
+        {
+          "x": 13,
+          "y": 8,
+          "color": "#00ff66"
+        },
+        {
+          "x": 14,
+          "y": 8,
+          "color": "#00ff66"
+        },
+        {
+          "x": 7,
+          "y": 9,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 9,
+          "color": "#00ff66"
+        },
+        {
+          "x": 7,
+          "y": 10,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 10,
+          "color": "#00ff66"
+        },
+        {
+          "x": 7,
+          "y": 11,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 11,
+          "color": "#00ff66"
+        },
+        {
+          "x": 7,
+          "y": 12,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 12,
+          "color": "#00ff66"
+        },
+        {
+          "x": 7,
+          "y": 13,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 13,
+          "color": "#00ff66"
+        },
+        {
+          "x": 7,
+          "y": 14,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 14,
+          "color": "#00ff66"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Four_Arms_16x16",
+      "grid": 16,
+      "cells": [
+        {
+          "x": 7,
+          "y": 0,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 0,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 2,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 2,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 5,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 5,
+          "color": "#ffffff"
+        },
+        {
+          "x": 0,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 1,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 2,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 5,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 10,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 11,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 12,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 13,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 14,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 0,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 1,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 2,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 5,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 10,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 11,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 12,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 13,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 14,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 10,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 10,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 11,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 11,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 12,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 12,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 13,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 13,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 14,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 14,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 15,
+          "color": "#ffffff"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Ring_16x16",
+      "grid": 16,
+      "cells": [
+        {
+          "x": 5,
+          "y": 4,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 6,
+          "y": 4,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 7,
+          "y": 4,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 8,
+          "y": 4,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 9,
+          "y": 4,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 10,
+          "y": 4,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 4,
+          "y": 5,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 5,
+          "y": 5,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 10,
+          "y": 5,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 11,
+          "y": 5,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 4,
+          "y": 6,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 11,
+          "y": 6,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 4,
+          "y": 7,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 11,
+          "y": 7,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 4,
+          "y": 8,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 11,
+          "y": 8,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 4,
+          "y": 9,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 11,
+          "y": 9,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 4,
+          "y": 10,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 5,
+          "y": 10,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 10,
+          "y": 10,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 11,
+          "y": 10,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 5,
+          "y": 11,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 6,
+          "y": 11,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 7,
+          "y": 11,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 8,
+          "y": 11,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 9,
+          "y": 11,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 10,
+          "y": 11,
+          "color": "#00d8ff"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Square_16x16",
+      "grid": 16,
+      "cells": [
+        {
+          "x": 4,
+          "y": 4,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 5,
+          "y": 4,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 6,
+          "y": 4,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 7,
+          "y": 4,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 8,
+          "y": 4,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 9,
+          "y": 4,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 10,
+          "y": 4,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 11,
+          "y": 4,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 4,
+          "y": 5,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 11,
+          "y": 5,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 4,
+          "y": 6,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 11,
+          "y": 6,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 4,
+          "y": 7,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 11,
+          "y": 7,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 4,
+          "y": 8,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 11,
+          "y": 8,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 4,
+          "y": 9,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 11,
+          "y": 9,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 4,
+          "y": 10,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 11,
+          "y": 10,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 4,
+          "y": 11,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 5,
+          "y": 11,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 6,
+          "y": 11,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 7,
+          "y": 11,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 8,
+          "y": 11,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 9,
+          "y": 11,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 10,
+          "y": 11,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 11,
+          "y": 11,
+          "color": "#ffcc00"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Classic_32x32",
+      "grid": 32,
+      "cells": [
+        {
+          "x": 15,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 2,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 2,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 5,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 5,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 6,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 6,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 9,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 9,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 10,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 10,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 11,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 11,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 12,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 12,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 13,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 13,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 14,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 14,
+          "color": "#ffffff"
+        },
+        {
+          "x": 1,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 2,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 5,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 6,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 9,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 10,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 11,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 12,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 13,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 14,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 17,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 18,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 19,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 20,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 21,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 22,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 23,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 24,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 25,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 26,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 27,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 28,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 29,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 30,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 1,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 2,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 5,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 6,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 9,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 10,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 11,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 12,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 13,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 14,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 17,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 18,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 19,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 20,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 21,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 22,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 23,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 24,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 25,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 26,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 27,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 28,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 29,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 30,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 17,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 17,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 18,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 18,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 19,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 19,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 20,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 20,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 21,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 21,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 22,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 22,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 23,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 23,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 24,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 24,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 25,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 25,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 26,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 26,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 27,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 27,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 28,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 28,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 29,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 29,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 30,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 30,
+          "color": "#ffffff"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Compact_Dot_32x32",
+      "grid": 32,
+      "cells": [
+        {
+          "x": 15,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 16,
+          "color": "#00ff66"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Open_Cross_32x32",
+      "grid": 32,
+      "cells": [
+        {
+          "x": 15,
+          "y": 0,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 0,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 2,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 2,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 5,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 5,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 6,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 6,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 9,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 9,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 10,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 10,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 11,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 11,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 12,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 12,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 13,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 13,
+          "color": "#ffffff"
+        },
+        {
+          "x": 0,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 1,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 2,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 5,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 6,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 9,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 10,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 11,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 12,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 13,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 18,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 19,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 20,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 21,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 22,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 23,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 24,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 25,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 26,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 27,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 28,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 29,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 30,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 31,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 0,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 1,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 2,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 5,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 6,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 9,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 10,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 11,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 12,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 13,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 18,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 19,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 20,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 21,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 22,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 23,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 24,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 25,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 26,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 27,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 28,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 29,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 30,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 31,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 18,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 18,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 19,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 19,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 20,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 20,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 21,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 21,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 22,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 22,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 23,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 23,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 24,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 24,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 25,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 25,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 26,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 26,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 27,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 27,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 28,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 28,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 29,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 29,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 30,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 30,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 31,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 31,
+          "color": "#ffffff"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Long_Cross_32x32",
+      "grid": 32,
+      "cells": [
+        {
+          "x": 15,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 2,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 2,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 5,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 5,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 6,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 6,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 9,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 9,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 10,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 10,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 11,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 11,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 12,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 12,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 13,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 13,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 14,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 14,
+          "color": "#ffffff"
+        },
+        {
+          "x": 1,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 2,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 5,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 6,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 9,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 10,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 11,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 12,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 13,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 14,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 17,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 18,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 19,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 20,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 21,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 22,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 23,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 24,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 25,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 26,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 27,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 28,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 29,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 30,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 1,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 2,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 5,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 6,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 9,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 10,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 11,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 12,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 13,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 14,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 17,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 18,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 19,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 20,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 21,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 22,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 23,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 24,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 25,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 26,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 27,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 28,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 29,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 30,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 17,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 17,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 18,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 18,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 19,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 19,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 20,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 20,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 21,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 21,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 22,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 22,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 23,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 23,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 24,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 24,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 25,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 25,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 26,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 26,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 27,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 27,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 28,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 28,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 29,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 29,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 30,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 30,
+          "color": "#ffffff"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Tactical_32x32",
+      "grid": 32,
+      "cells": [
+        {
+          "x": 15,
+          "y": 1,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 1,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 2,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 2,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 3,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 3,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 4,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 4,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 5,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 5,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 6,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 6,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 8,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 8,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 9,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 9,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 10,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 10,
+          "color": "#00ff66"
+        },
+        {
+          "x": 1,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 2,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 3,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 4,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 5,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 6,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 7,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 9,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 10,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 21,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 22,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 23,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 24,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 25,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 26,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 27,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 28,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 29,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 30,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 1,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 2,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 3,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 4,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 5,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 6,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 7,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 9,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 10,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 21,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 22,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 23,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 24,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 25,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 26,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 27,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 28,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 29,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 30,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 21,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 21,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 22,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 22,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 23,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 23,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 24,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 24,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 25,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 25,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 26,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 26,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 27,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 27,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 28,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 28,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 29,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 29,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 30,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 30,
+          "color": "#00ff66"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Dot_And_Cross_32x32",
+      "grid": 32,
+      "cells": [
+        {
+          "x": 15,
+          "y": 1,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 1,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 2,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 2,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 3,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 3,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 4,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 4,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 5,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 5,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 6,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 6,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 7,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 8,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 8,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 9,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 9,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 10,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 10,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 11,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 11,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 12,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 12,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 13,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 13,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 14,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 14,
+          "color": "#00ff66"
+        },
+        {
+          "x": 1,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 2,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 3,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 4,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 5,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 6,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 7,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 9,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 10,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 11,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 12,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 13,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 14,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 17,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 18,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 19,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 20,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 21,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 22,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 23,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 24,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 25,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 26,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 27,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 28,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 29,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 30,
+          "y": 15,
+          "color": "#00ff66"
+        },
+        {
+          "x": 1,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 2,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 3,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 4,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 5,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 6,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 7,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 8,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 9,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 10,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 11,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 12,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 13,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 14,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 17,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 18,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 19,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 20,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 21,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 22,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 23,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 24,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 25,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 26,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 27,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 28,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 29,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 30,
+          "y": 16,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 17,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 17,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 18,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 18,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 19,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 19,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 20,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 20,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 21,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 21,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 22,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 22,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 23,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 23,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 24,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 24,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 25,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 25,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 26,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 26,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 27,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 27,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 28,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 28,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 29,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 29,
+          "color": "#00ff66"
+        },
+        {
+          "x": 15,
+          "y": 30,
+          "color": "#00ff66"
+        },
+        {
+          "x": 16,
+          "y": 30,
+          "color": "#00ff66"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Four_Arms_32x32",
+      "grid": 32,
+      "cells": [
+        {
+          "x": 15,
+          "y": 0,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 0,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 1,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 2,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 2,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 3,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 4,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 5,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 5,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 6,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 6,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 7,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 8,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 9,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 9,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 10,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 10,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 11,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 11,
+          "color": "#ffffff"
+        },
+        {
+          "x": 0,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 1,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 2,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 5,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 6,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 9,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 10,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 11,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 20,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 21,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 22,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 23,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 24,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 25,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 26,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 27,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 28,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 29,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 30,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 31,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 0,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 1,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 2,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 3,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 4,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 5,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 6,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 7,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 8,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 9,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 10,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 11,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 20,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 21,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 22,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 23,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 24,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 25,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 26,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 27,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 28,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 29,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 30,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 31,
+          "y": 16,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 20,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 20,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 21,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 21,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 22,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 22,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 23,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 23,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 24,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 24,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 25,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 25,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 26,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 26,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 27,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 27,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 28,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 28,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 29,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 29,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 30,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 30,
+          "color": "#ffffff"
+        },
+        {
+          "x": 15,
+          "y": 31,
+          "color": "#ffffff"
+        },
+        {
+          "x": 16,
+          "y": 31,
+          "color": "#ffffff"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Ring_32x32",
+      "grid": 32,
+      "cells": [
+        {
+          "x": 14,
+          "y": 7,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 15,
+          "y": 7,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 16,
+          "y": 7,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 17,
+          "y": 7,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 11,
+          "y": 8,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 12,
+          "y": 8,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 13,
+          "y": 8,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 14,
+          "y": 8,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 15,
+          "y": 8,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 16,
+          "y": 8,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 17,
+          "y": 8,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 18,
+          "y": 8,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 19,
+          "y": 8,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 20,
+          "y": 8,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 10,
+          "y": 9,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 11,
+          "y": 9,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 12,
+          "y": 9,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 13,
+          "y": 9,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 14,
+          "y": 9,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 15,
+          "y": 9,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 16,
+          "y": 9,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 17,
+          "y": 9,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 18,
+          "y": 9,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 19,
+          "y": 9,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 20,
+          "y": 9,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 21,
+          "y": 9,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 9,
+          "y": 10,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 10,
+          "y": 10,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 11,
+          "y": 10,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 12,
+          "y": 10,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 13,
+          "y": 10,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 18,
+          "y": 10,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 19,
+          "y": 10,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 20,
+          "y": 10,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 21,
+          "y": 10,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 22,
+          "y": 10,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 8,
+          "y": 11,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 9,
+          "y": 11,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 10,
+          "y": 11,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 11,
+          "y": 11,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 20,
+          "y": 11,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 21,
+          "y": 11,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 22,
+          "y": 11,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 23,
+          "y": 11,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 8,
+          "y": 12,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 9,
+          "y": 12,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 10,
+          "y": 12,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 21,
+          "y": 12,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 22,
+          "y": 12,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 23,
+          "y": 12,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 8,
+          "y": 13,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 9,
+          "y": 13,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 10,
+          "y": 13,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 21,
+          "y": 13,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 22,
+          "y": 13,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 23,
+          "y": 13,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 7,
+          "y": 14,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 8,
+          "y": 14,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 9,
+          "y": 14,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 22,
+          "y": 14,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 23,
+          "y": 14,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 24,
+          "y": 14,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 7,
+          "y": 15,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 8,
+          "y": 15,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 9,
+          "y": 15,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 22,
+          "y": 15,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 23,
+          "y": 15,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 24,
+          "y": 15,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 7,
+          "y": 16,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 8,
+          "y": 16,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 9,
+          "y": 16,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 22,
+          "y": 16,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 23,
+          "y": 16,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 24,
+          "y": 16,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 7,
+          "y": 17,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 8,
+          "y": 17,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 9,
+          "y": 17,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 22,
+          "y": 17,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 23,
+          "y": 17,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 24,
+          "y": 17,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 8,
+          "y": 18,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 9,
+          "y": 18,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 10,
+          "y": 18,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 21,
+          "y": 18,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 22,
+          "y": 18,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 23,
+          "y": 18,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 8,
+          "y": 19,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 9,
+          "y": 19,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 10,
+          "y": 19,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 21,
+          "y": 19,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 22,
+          "y": 19,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 23,
+          "y": 19,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 8,
+          "y": 20,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 9,
+          "y": 20,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 10,
+          "y": 20,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 11,
+          "y": 20,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 20,
+          "y": 20,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 21,
+          "y": 20,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 22,
+          "y": 20,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 23,
+          "y": 20,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 9,
+          "y": 21,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 10,
+          "y": 21,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 11,
+          "y": 21,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 12,
+          "y": 21,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 13,
+          "y": 21,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 18,
+          "y": 21,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 19,
+          "y": 21,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 20,
+          "y": 21,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 21,
+          "y": 21,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 22,
+          "y": 21,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 10,
+          "y": 22,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 11,
+          "y": 22,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 12,
+          "y": 22,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 13,
+          "y": 22,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 14,
+          "y": 22,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 15,
+          "y": 22,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 16,
+          "y": 22,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 17,
+          "y": 22,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 18,
+          "y": 22,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 19,
+          "y": 22,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 20,
+          "y": 22,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 21,
+          "y": 22,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 11,
+          "y": 23,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 12,
+          "y": 23,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 13,
+          "y": 23,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 14,
+          "y": 23,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 15,
+          "y": 23,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 16,
+          "y": 23,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 17,
+          "y": 23,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 18,
+          "y": 23,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 19,
+          "y": 23,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 20,
+          "y": 23,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 14,
+          "y": 24,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 15,
+          "y": 24,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 16,
+          "y": 24,
+          "color": "#00d8ff"
+        },
+        {
+          "x": 17,
+          "y": 24,
+          "color": "#00d8ff"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    },
+    {
+      "format": "CrosshairVibe",
+      "version": 1,
+      "name": "Square_32x32",
+      "grid": 32,
+      "cells": [
+        {
+          "x": 8,
+          "y": 8,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 9,
+          "y": 8,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 10,
+          "y": 8,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 11,
+          "y": 8,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 12,
+          "y": 8,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 13,
+          "y": 8,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 14,
+          "y": 8,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 15,
+          "y": 8,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 16,
+          "y": 8,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 17,
+          "y": 8,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 18,
+          "y": 8,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 19,
+          "y": 8,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 20,
+          "y": 8,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 21,
+          "y": 8,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 22,
+          "y": 8,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 23,
+          "y": 8,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 8,
+          "y": 9,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 23,
+          "y": 9,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 8,
+          "y": 10,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 23,
+          "y": 10,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 8,
+          "y": 11,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 23,
+          "y": 11,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 8,
+          "y": 12,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 23,
+          "y": 12,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 8,
+          "y": 13,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 23,
+          "y": 13,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 8,
+          "y": 14,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 23,
+          "y": 14,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 8,
+          "y": 15,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 23,
+          "y": 15,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 8,
+          "y": 16,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 23,
+          "y": 16,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 8,
+          "y": 17,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 23,
+          "y": 17,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 8,
+          "y": 18,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 23,
+          "y": 18,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 8,
+          "y": 19,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 23,
+          "y": 19,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 8,
+          "y": 20,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 23,
+          "y": 20,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 8,
+          "y": 21,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 23,
+          "y": 21,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 8,
+          "y": 22,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 23,
+          "y": 22,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 8,
+          "y": 23,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 9,
+          "y": 23,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 10,
+          "y": 23,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 11,
+          "y": 23,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 12,
+          "y": 23,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 13,
+          "y": 23,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 14,
+          "y": 23,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 15,
+          "y": 23,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 16,
+          "y": 23,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 17,
+          "y": 23,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 18,
+          "y": 23,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 19,
+          "y": 23,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 20,
+          "y": 23,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 21,
+          "y": 23,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 22,
+          "y": 23,
+          "color": "#ffcc00"
+        },
+        {
+          "x": 23,
+          "y": 23,
+          "color": "#ffcc00"
+        }
+      ],
+      "outline": "#000000",
+      "transparency": 0,
+      "scale": 100,
+      "base_size": 64,
+      "source": "preset"
+    }
+  ],
+  "deleted_presets": []
+}

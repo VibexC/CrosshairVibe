@@ -9,20 +9,13 @@ if errorlevel 1 (
     exit /b 1
 )
 
-python -c "import PySide6, PyInstaller, PIL" >nul 2>nul
+python -c "import PySide6, PyInstaller" >nul 2>nul
 if errorlevel 1 (
-    python -m pip install -r requirements.txt > "%LOG%" 2>&1
+    python -m pip install PySide6 PyInstaller > "%LOG%" 2>&1
     if errorlevel 1 (start "" notepad.exe "%LOG%" & exit /b 1)
 )
 
-python make_icon.py > "%LOG%" 2>&1
-if errorlevel 1 (
-    echo Icon generation failed. Details are in build.log.>> "%LOG%"
-    start "" notepad.exe "%LOG%"
-    exit /b 1
-)
-
-python -m PyInstaller --noconfirm --clean --onefile --windowed --name CrosshairVibe --icon "crosshairvibe.ico" --add-data "preset_library.json;." --add-data "crosshairvibe.svg;." CrosshairVibe.py >> "%LOG%" 2>&1
+python -m PyInstaller --noconfirm --clean --onefile --windowed --name CrosshairVibe --icon "crosshairvibe.ico" --add-data "preset_library.json;." --add-data "crosshairvibe.ico;." CrosshairVibe.py > "%LOG%" 2>&1
 if errorlevel 1 (
     echo Build failed. Details are in build.log.>> "%LOG%"
     start "" notepad.exe "%LOG%"
