@@ -34,9 +34,9 @@ The launcher installs missing requirements and starts the GUI without leaving a 
 
 ## Build an EXE
 
-Run `Build_EXE.bat`. The executable is created in `dist\\CrosshairVibe.exe`. Build output is saved to `build.log`.
+Run `Build_EXE.bat`. The script converts `crosshairvibe.svg` into a multi-resolution Windows icon and embeds it in the executable, which is created in `dist\\CrosshairVibe.exe`. Build output is saved to `build.log`.
 
-## Local data
+The application window uses the scalable `crosshairvibe.svg` icon. `make_icon.py` generates the temporary `.ico` file needed by PyInstaller, so the binary icon does not need to be stored in the repository.\n\n## Local data
 
 `%LOCALAPPDATA%\\CrosshairVibe\\` stores the crosshair library, PNG previews and settings.
 
