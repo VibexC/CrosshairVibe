@@ -23,6 +23,16 @@ Maintained by **VibexC**.
 - Crosshair codes can be copied to the clipboard and imported again; no individual JSON/code sidecar files are created.
 - The global visibility key remains configurable in the Keybinds tab.
 
+## Screenshots
+
+### Crosshair customizer
+
+![Crosshair customizer](screenshots/crosshair-customizer.png)
+
+### Crosshair previews
+
+![Crosshair previews](screenshots/crosshair-previews.png)
+
 ## Install / run
 
 1. Extract the ZIP to a normal folder.
@@ -51,3 +61,4 @@ CrosshairVibe includes and modifies an existing MIT-licensed codebase. The origi
 ### Centered presets and application icon
 
 All bundled presets (4×4, 8×8, 16×16 and 32×32) use centered, four-way-symmetric pixel coordinates. Existing local built-in presets are refreshed from the updated bundled library at startup; deleted presets remain deleted. The CrosshairVibe icon is used by the app window and embedded into the Windows EXE by `Build_EXE.bat`.
+
